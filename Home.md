@@ -38,7 +38,7 @@ Are you tired of dealing with Sin, Cos, Tan ? This calculator will help you find
 
 ### **_Length Converter_**
 
-The length converter lets you convert the length unit from the micro to macro scale.  I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
+The length converter lets you convert the length units from the micro to macro scale. I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
 
 * Millimeters
 * Centimeters
@@ -48,3 +48,149 @@ The length converter lets you convert the length unit from the micro to macro sc
 * Inches
 * feet
 * Yards
+
+### **_Length Converter_**
+
+The time converter lets you convert the time units from the micro to macro scale. I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
+
+* Nanoseconds
+* Microseconds
+* Milliseconds
+* Centiseconds
+* Deciseconds
+* Seconds
+* Minutes
+* Hours
+* Days
+* Weeks
+* Months
+* Years
+
+### **_Currency Converter_**
+
+The currency converter lets you convert the currency units from 52 countries. I have provided a legend with every currency with the flag of the country they belong to. This converter works with the following currencies:
+
+*AED: Arab Emirates Dirham
+*ARS: Argentine Peso
+*AUD: Australian Dollar
+*ARS: BGN: Bulgarian LEV
+*BRL: Brazilian Real
+*BSD: Bahamian Dollar
+*CAD: Canadian Dollar
+*CHF: Swiss Franc
+*CLP: Chilean Peso
+*CNY: Chinese Yuan
+*COP: Colombian Peso
+*EGP: Egyptian Pound
+*EUR: Euro
+*DOP: Dominican Peso
+*FJD: Fijian Dollar
+*GBP: British Pound
+*GTQ: Guatemalan Quetzal
+*HKD: Hong Kong Dollar
+*HRK: Croatian Kuna
+*HUF: Hungarian Forint
+*IDR: Indonesian Rupiah
+*ILS: Israeli Shekel
+*INR: Indian Rupee
+*ISK: Icelandic Króna
+*JPY: Japanese Yen
+*KRW: South Korean Won
+*KZT: Kazakhstani Tenge
+*MXN: Mexican Peso
+*MYR: Malaysian Ringgit
+*NOK: Norwegian Krone
+*NZD: New Zealand Dollar
+*PAB: Panamanian Balboa
+*PEN: Peruvian Sol
+*PHP: Philippine Peso
+*PKR: Pakistani Rupee
+*PLN: Polish Zloty
+*PYG: Paraguayan Guaraní
+*RON: Romanian Leu
+*RUB: Russian Ruble
+*SAR: Saudi Riyal
+*SEK: Swedish Króna
+*SGD: Singapore Dollar
+*THB: Thai Baht
+*TRY: Turkish Lira
+*TWD: New Taiwan Dollar
+*UAH: Ukrainian Hryvnia
+*USD: United States Dollar
+*VEF: Venezuelan Bolivar
+
+
+### **Weight Converter_**
+
+The Weight converter lets you convert the time units from the micro to macro scale. I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
+
+***Micrograms**
+
+    1 µg = 0.001 mg
+    1 µg = 3.5274e-8 oz
+    1 µg = 0.000001 g
+    1 µg = 2.2046e-9 lb
+    1 µg = 1e-9 kg
+    1 µg = 1e-12 t
+
+***Milligrams**
+
+    1 mg = 1000 µg
+    1 mg = 3.5274e-5 oz
+    1 mg = 0.001 g
+    1 mg = 2.2046e-6 lb
+    1 mg = 1e-6 kg
+    1 mg = 1e-9 t
+
+***Ounces**
+
+    1 oz = 28349.5 μg
+    1 oz = 28.3495 mg
+    1 oz = 0.0283495 g
+    1 oz = 0.0625 lb
+    1 oz = 0.0283495 kg
+    1 oz = 2.83495e-5 t
+
+** Grams**
+
+Grams
+
+    1 g = 1000000 μg
+    1 g = 1000 mg
+    1 g = 0.0352739619 oz
+    1 g = 0.00220462262 lb
+    1 g = 0.001 kg
+    1 g = 1e-6 t
+
+
+***Pounds**
+
+    1 g = 453592370 μg
+    1 g = 453.59237 mg
+    1 g = 16 oz
+    1 g = 453.59237 g
+    1 g = 0.45359237 kg
+    1 g = 4.54e-4 t
+
+** Kilograms**
+
+    1 kg = 1e6 μg
+    1 kg = 1e3 mg
+    1 kg = 35.27396 oz
+    1 kg = 1000 g
+    1 kg = 2.20462 kg
+    1 kg =0.001 t
+
+**Ton**
+
+    1 t = 1e12 μg
+    1 t = 1e9 mg
+    1 t = 35273.96 oz
+    1 t = 1e6 g
+    1 t = 2,204.62 lb
+    1 t = 1,000 kg
+
+
+
+
+
