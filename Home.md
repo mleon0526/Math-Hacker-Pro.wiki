@@ -500,6 +500,6 @@ The area of triangle calculator let's you find either the area, base and height 
 
 # *Documentation*
 
-Dive into detailed explanations, examples, and applications in the fields of _*trigonometry_*, _*geometry*_, _*algebra*_, _*calculus*_, and _*statistics_*. Our expertly curated content is designed to support students, educators, and professionals, offering clear and concise documentation that makes even the most complex topics accessible. From understanding trigonometric functions and geometric theorems to solving algebraic equations, exploring calculus concepts, and analyzing statistical data, our resources are here to enhance your learning and problem-solving skills. Whether you're preparing for exams, teaching a class, or working on a project, our math documentation provides the tools and insights you need to succeed. 
+Dive into detailed explanations, examples, and applications in the fields of *_trigonometry_*, *_geometry_*, *_algebra_*, *_calculus_*, and *_statistics_*. Our expertly curated content is designed to support students, educators, and professionals, offering clear and concise documentation that makes even the most complex topics accessible. From understanding trigonometric functions and geometric theorems to solving algebraic equations, exploring calculus concepts, and analyzing statistical data, our resources are here to enhance your learning and problem-solving skills. Whether you're preparing for exams, teaching a class, or working on a project, our math documentation provides the tools and insights you need to succeed. 
 
 
