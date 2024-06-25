@@ -40,31 +40,258 @@ Are you tired of dealing with Sin, Cos, Tan ? This calculator will help you find
 
 The length converter lets you convert the length units from the micro to macro scale. I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
 
-* Millimeters
-* Centimeters
-* Meters
-* Kilometers
-* Miles
-* Inches
-* feet
-* Yards
+*** Millimeters **
+
+    1 mm = 0.1cm
+    1 mm = 0.001m
+    1 mm = 0.000001km
+    1 mm = 0.000000621371 mi
+    1 mm = 0.0393701 in
+    1 mm = 0.00109361 yd
+    1 mm = 0.00328084 ft
+
+*** Centimeters **
+
+    1 cm = 10 mm
+    1 cm = 0.01 m
+    1 cm = 0.00001 km
+    1 cm = 0.0000062137 mi
+    1 cm = 0.393701 in
+    1 cm = 0.0109361 yds
+    1 cm = 0.0328084 ft
+
+*** Meters **
+
+    1 m= 1000 mm
+    1 m= 100 cm
+    1 m= 0.001 km
+    1 m= 0.000621371 mi
+    1 m= 39.3701 in
+    1 m= 1.09361 yd
+    1 m= 3.28084 ft
+
+*** Kilometers **
+
+    1 km = 1,000,000 mm
+    1 km = 100,000 cm
+    1 km = 1,000 m
+    1 km = 0.621371 mi
+    1 km = 39,370.1 in
+    1 km = 1,093.61 yds
+    1 km = 3,280.84ft
+
+*** Miles **
+
+    1 mile = 1,609,344 mm
+    1 mile = 160,934.4 cm
+    1 mile = 1,609.344 m
+    1 mile = 1.609344 km
+    1 mile = 63,360 in
+    1 mile = 1,760 yds
+    1 mile = 5,280 ft
+
+*** Inches **
+
+    1 in = 25.4 mm
+    1 in = 2.54 cm
+    1 in = 0.0254 m
+    1 in = 0.0000254 km
+    1 in = 0.00001578283 mi
+    1 in = 0.0277777778 yd
+    1 in = 0.0833333333 ft
+
+*** feet **
+
+    1 ft = 304.8 mm
+    1 ft = 30.48 cm
+    1 ft = 0.3048 m
+    1 ft = 0.0003048 km
+    1 ft = 0.000189394 mi
+    1 ft = 12 in
+    1 ft = 0.333333 yds
+
+*** Yards **
+
+    1 yds = 914.4 mm
+    1 yds = 91.44 cm
+    1 yds = 0.9144 m
+    1 yds = 0.0009144 km
+    1 yds = 0.000568182 mi
+    1 yds = 3 ft
+    1 yds = 36 in
+
 
 ### **_Length Converter_**
 
 The time converter lets you convert the time units from the micro to macro scale. I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
 
-* Nanoseconds
-* Microseconds
-* Milliseconds
-* Centiseconds
-* Deciseconds
-* Seconds
-* Minutes
-* Hours
-* Days
-* Weeks
-* Months
-* Years
+*** Nanoseconds ** 
+
+    1 ns = 0.001 μs
+    1 ns = 1e-6 ms
+    1 ns = 1e-7 cs
+    1 ns = 1e-8 ds
+    1 ns = 1e-9 s
+    1 μs = 1.66667e-11 min
+    1 ns = 2.77778e-13 hr
+    1 ns = 1.15741e-14 dy
+    1 ns = 1.65344e-15 wk
+    1 ns = 3.80517e-16 mh
+    1 ns = 3.16888e-17 yr
+
+*** Microseconds **
+
+    1 μs = 1000 ns
+    1 μs = 0.001 ms
+    1 μs = 0.01 cs
+    1 μs = 0.1 ds
+    1 μs = 1 x 10^-6 s
+    1 μs = 1.66667e-8 min
+    1 μs = 2.77778e-10 hr
+    1 μs = 1.15741e-11 dy
+    1 μs = 1.65344e-12 wk
+    1 μs = 3.80517e-13 mh
+    1 μs = 3.16888e-14 yr
+
+*** Milliseconds **
+
+    1 μs = 1000 ns
+    1 μs = 0.001 ms
+    1 μs = 0.01 cs
+    1 μs = 0.1 ds
+    1 μs = 1 x 10^-6 s
+    1 μs = 1.66667e-8 min
+    1 μs = 2.77778e-10 hr
+    1 μs = 1.15741e-11 dy
+    1 μs = 1.65344e-12 wk
+    1 μs = 3.80517e-13 mh
+    1 μs = 3.16888e-14 yr
+
+*** Centiseconds **
+
+    1 μs = 1000 ns
+    1 μs = 0.001 ms
+    1 μs = 0.01 cs
+    1 μs = 0.1 ds
+    1 μs = 1 x 10^-6 s
+    1 μs = 1.66667e-8 min
+    1 μs = 2.77778e-10 hr
+    1 μs = 1.15741e-11 dy
+    1 μs = 1.65344e-12 wk
+    1 μs = 3.80517e-13 mh
+    1 μs = 3.16888e-14 yr
+
+*** Deciseconds **
+
+    1 ds = 1e8 ns
+    1 ds = 1e5 μs
+    1 ds = 100 ms
+    1 ds = 10 cs
+    1 ds = 0.1 s
+    1 ds = 0.00167 min
+    1 ds = 2.2.778e-5 hr
+    1 ds = 1.1574e-6 dy
+    1 ds = 1.6534e-7 wk
+    1 ds = 3.8052e-8 mh
+    1 ds = 3.171e-9 yr
+
+*** Seconds **
+
+    1 ds = 1e8 ns
+    1 ds = 1e5 μs
+    1 ds = 100 ms
+    1 ds = 10 cs
+    1 ds = 0.1 s
+    1 ds = 0.00167 min
+    1 ds = 2.2.778e-5 hr
+    1 ds = 1.1574e-6 dy
+    1 ds = 1.6534e-7 wk
+    1 ds = 3.8052e-8 mh
+    1 ds = 3.171e-9 yr
+
+*** Minutes **
+
+    1 ds = 1e8 ns
+    1 ds = 1e5 μs
+    1 ds = 100 ms
+    1 ds = 10 cs
+    1 ds = 0.1 s
+    1 ds = 0.00167 min
+    1 ds = 2.2.778e-5 hr
+    1 ds = 1.1574e-6 dy
+    1 ds = 1.6534e-7 wk
+    1 ds = 3.8052e-8 mh
+    1 ds = 3.171e-9 yr
+
+*** Hours **
+
+    1 ds = 1e8 ns
+    1 ds = 1e5 μs
+    1 ds = 100 ms
+    1 ds = 10 cs
+    1 ds = 0.1 s
+    1 ds = 0.00167 min
+    1 ds = 2.2.778e-5 hr
+    1 ds = 1.1574e-6 dy
+    1 ds = 1.6534e-7 wk
+    1 ds = 3.8052e-8 mh
+    1 ds = 3.171e-9 yr
+
+*** Days **
+
+    1 ds = 1e8 ns
+    1 ds = 1e5 μs
+    1 ds = 100 ms
+    1 ds = 10 cs
+    1 ds = 0.1 s
+    1 ds = 0.00167 min
+    1 ds = 2.2.778e-5 hr
+    1 ds = 1.1574e-6 dy
+    1 ds = 1.6534e-7 wk
+    1 ds = 3.8052e-8 mh
+    1 ds = 3.171e-9 yr
+
+*** Weeks **
+
+    1 wk = 6.048e14 ns
+    1 wk = 6.048e11 μs
+    1 wk = 6.048e8 ms
+    1 wk = 6.048e7 cs
+    1 wk = 6.048e6 ds
+    1 wk = 6.048e5 s
+    1 wk = 10080 min
+    1 wk = 168 hr
+    1 wk = 7 dy
+    1 wk = 1/4.3 mh
+    1 wk = 1/52 yr
+
+*** Months **
+
+    1 mh = 2.592e15 ns
+    1 mh = 2.592e12 μs
+    1 mh = 2.592e9 ms
+    1 mh = 2.592e8 cs
+    1 mh = 2.592e7 ds
+    1 mh = 6.048e6 s
+    1 mh = 43200 min
+    1 mh = 7200 hr
+    1 mh = 30 dy
+    1 mh = 4.287 wk
+    1 mh = 1/12 yr
+
+*** Years **
+
+    1 yr = 3.1536e16 ns
+    1 yr = 3.1536e16 μs
+    1 yr = 3.1536e16 ms
+    1 yr = 3.1536e16 cs
+    1 yr = 3.1536e16 ds
+    1 yr = 31536000 s
+    1 yr = 525600 min
+    1 yr = 8760 hr
+    1 yr = 365 dy
+    1 yr = 52 wk
+    1 yr = 12 mh
 
 ### **_Currency Converter_**
 
@@ -189,6 +416,43 @@ Grams
     1 t = 1e6 g
     1 t = 2,204.62 lb
     1 t = 1,000 kg
+
+### **Temperature Converter_**
+
+The Weight converter lets you convert the temperature units based on Celsius, Farenheit and Kelvin. I have provided a list with all the conversions per unit so that you can also have a reference in case you want to do the operations manually. This converter works with the following units:
+
+***Celsius**
+
+    1 µg = 0.001 mg
+    1 µg = 3.5274e-8 oz
+    1 µg = 0.000001 g
+    1 µg = 2.2046e-9 lb
+    1 µg = 1e-9 kg
+    1 µg = 1e-12 t
+
+***Farenheit**
+
+    1 F° = -17.22 C°
+    1 F° = 255.93 K°
+
+***Kelvin**
+
+    1 K° = -272.15 C°
+    1 K° = -457.87 F°
+
+### **Radian/Degreee Converter_**
+
+The Radian/Degreee converter lets you convert the tigonometric units based on Cwether you want them in radians or degrees. I have provided a list were you can see the methods to convert if you want to do it manually: 
+
+***Degrees**
+
+Radian * 180/𝜋 
+
+***Radians**
+
+Degree * 𝜋/180 
+
+
 
 
 
