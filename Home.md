@@ -70,54 +70,54 @@ The time converter lets you convert the time units from the micro to macro scale
 
 The currency converter lets you convert the currency units from 52 countries. I have provided a legend with every currency with the flag of the country they belong to. This converter works with the following currencies:
 
-*AED: Arab Emirates Dirham
-*ARS: Argentine Peso
-*AUD: Australian Dollar
-*ARS: BGN: Bulgarian LEV
-*BRL: Brazilian Real
-*BSD: Bahamian Dollar
-*CAD: Canadian Dollar
-*CHF: Swiss Franc
-*CLP: Chilean Peso
-*CNY: Chinese Yuan
-*COP: Colombian Peso
-*EGP: Egyptian Pound
-*EUR: Euro
-*DOP: Dominican Peso
-*FJD: Fijian Dollar
-*GBP: British Pound
-*GTQ: Guatemalan Quetzal
-*HKD: Hong Kong Dollar
-*HRK: Croatian Kuna
-*HUF: Hungarian Forint
-*IDR: Indonesian Rupiah
-*ILS: Israeli Shekel
-*INR: Indian Rupee
-*ISK: Icelandic Króna
-*JPY: Japanese Yen
-*KRW: South Korean Won
-*KZT: Kazakhstani Tenge
-*MXN: Mexican Peso
-*MYR: Malaysian Ringgit
-*NOK: Norwegian Krone
-*NZD: New Zealand Dollar
-*PAB: Panamanian Balboa
-*PEN: Peruvian Sol
-*PHP: Philippine Peso
-*PKR: Pakistani Rupee
-*PLN: Polish Zloty
-*PYG: Paraguayan Guaraní
-*RON: Romanian Leu
-*RUB: Russian Ruble
-*SAR: Saudi Riyal
-*SEK: Swedish Króna
-*SGD: Singapore Dollar
-*THB: Thai Baht
-*TRY: Turkish Lira
-*TWD: New Taiwan Dollar
-*UAH: Ukrainian Hryvnia
-*USD: United States Dollar
-*VEF: Venezuelan Bolivar
+* AED: Arab Emirates Dirham
+* ARS: Argentine Peso
+* AUD: Australian Dollar
+* ARS: BGN: Bulgarian LEV
+* BRL: Brazilian Real
+* BSD: Bahamian Dollar
+* CAD: Canadian Dollar
+* CHF: Swiss Franc
+* CLP: Chilean Peso
+* CNY: Chinese Yuan
+* COP: Colombian Peso
+* EGP: Egyptian Pound
+* EUR: Euro
+* DOP: Dominican Peso
+* FJD: Fijian Dollar
+* GBP: British Pound
+* GTQ: Guatemalan Quetzal
+* HKD: Hong Kong Dollar
+* HRK: Croatian Kuna
+* HUF: Hungarian Forint
+* IDR: Indonesian Rupiah
+* ILS: Israeli Shekel
+* INR: Indian Rupee
+* ISK: Icelandic Króna
+* JPY: Japanese Yen
+* KRW: South Korean Won
+* KZT: Kazakhstani Tenge
+* MXN: Mexican Peso
+* MYR: Malaysian Ringgit
+* NOK: Norwegian Krone
+* NZD: New Zealand Dollar
+* PAB: Panamanian Balboa
+* PEN: Peruvian Sol
+* PHP: Philippine Peso
+* PKR: Pakistani Rupee
+* PLN: Polish Zloty
+* PYG: Paraguayan Guaraní
+* RON: Romanian Leu
+* RUB: Russian Ruble
+* SAR: Saudi Riyal
+* SEK: Swedish Króna
+* SGD: Singapore Dollar
+* THB: Thai Baht
+* TRY: Turkish Lira
+* TWD: New Taiwan Dollar
+* UAH: Ukrainian Hryvnia
+* USD: United States Dollar
+* VEF: Venezuelan Bolivar
 
 
 ### **Weight Converter_**
