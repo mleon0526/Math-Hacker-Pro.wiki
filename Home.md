@@ -4,6 +4,8 @@
 
 One of the main pillars of this project is thinking about the user and what their needs are. Are calculators not only work with calculating one answer, rather you can find multiple answers according to your needs. For example, in our volume and area of shapes calculator, let's say you already have the volume or area. You can use the specified calculator to find a missing side. When developing this software, we thought that making it that way will bring more utility for the user because it's way easier than to memorize the formulas and do it by calculator or hand. We want our users to duplicate their productivity when solving math problems so that they can focus on other aspects of their work. 
 
+*Note*: _The calculators only work with positive numbers. The only one that can work with negative numbers is the scientific calculator._
+
 **Let's dive into each section:**
 
 ## **Calculators**
