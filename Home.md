@@ -440,7 +440,7 @@ The Weight converter lets you convert the temperature units based on Celsius, Fa
     1 K° = -272.15 C°
     1 K° = -457.87 F°
 
-### **Radian/Degreee Converter_**
+### **Radian/Degreee Converter**
 
 The Radian/Degreee converter lets you convert the tigonometric units based on Cwether you want them in radians or degrees. I have provided a list were you can see the methods to convert if you want to do it manually: 
 
@@ -452,9 +452,54 @@ Radian * 180/𝜋
 
 Degree * 𝜋/180 
 
+# *Volume of Shapes calculators*
+
+### *Volume of Rectangular Prism*
+
+The volume of rectangular prism calculator let's you find either the volume, width, height or length of a rectangular prism. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
+
+### *Volume of Sphere*
+
+The volume of sphere calculator let's you find either the volume or radius of a sphere. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
+
+### *Volume of Cylinder*
+
+The volume of cylinder calculator let's you find either the volume, radius and height of a cylinder. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
 
 
+### *Volume of Cone*
+
+The volume of cone calculator let's you find either the volume, radius and height of a cone. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
+
+### *Volume of Pyramid*
+
+The volume of pyramid calculator let's you find either the volume, length, width and height of a cone. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
+
+### *Volume of Pyramid*
+
+The volume of pyramid calculator let's you find either the volume, length, width and height of a cone. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
+
+### *Volume of Pyramid*
+
+The volume of pyramid calculator let's you find either the volume, length, width and height of a cone. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually. 
+
+# *Area of Shapes* 
 
 
+### *Area of Circle*
+
+The area of Circle calculator let's you find either the area, length and width of a circle. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually.
+
+### *Area of Rectangle*
+
+The area of rectangle calculator let's you find either the area or the radius of a circle. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually.  
+
+### *Area of Triangle*
+
+The area of triangle calculator let's you find either the area, base and height of a circle. On the left you have an image of the shape while on the right you have an image with all of the formulas if you want to make the calculations manually.
+
+# *Documentation*
+
+Dive into detailed explanations, examples, and applications in the fields of _*trigonometry_*, _*geometry*_, _*algebra*_, _*calculus*_, and _*statistics_*. Our expertly curated content is designed to support students, educators, and professionals, offering clear and concise documentation that makes even the most complex topics accessible. From understanding trigonometric functions and geometric theorems to solving algebraic equations, exploring calculus concepts, and analyzing statistical data, our resources are here to enhance your learning and problem-solving skills. Whether you're preparing for exams, teaching a class, or working on a project, our math documentation provides the tools and insights you need to succeed. 
 
 
